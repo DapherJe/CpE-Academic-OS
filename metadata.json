@@ -1,0 +1,6 @@
+{
+  "name": "SLSU CpE Academic OS",
+  "description": "Southern Leyte State University BS in Computer Engineering academic management OS — V2.0 with grade calculation engine, Latin Honors simulator, prerequisite intelligence, study analytics, student finance tracker, and AI study assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SLSU CpE Academic OS — V2.0</title>
+    <meta name="description" content="Southern Leyte State University BS in Computer Engineering academic management OS — V2.0 with grade calculation engine, Latin Honors simulator, prerequisite intelligence, study analytics, student finance tracker, and AI study assistant." />
+    <meta property="og:title" content="SLSU CpE Academic OS" />
+    <meta property="og:description" content="Grade tracker, Latin Honors survival simulator, prerequisite map, study center, finance tracker, and CpE AI study assistant for SLSU BSCpE students." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem('slsu-theme');
+        if (t === 'dark') {
+          document.documentElement.classList.add('dark');
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
